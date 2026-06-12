@@ -6,8 +6,8 @@ I build tools that give people their month back.
 I'm equal parts artist, mathematician, scientist, and clown — but mostly I am a programmer.
 Four things I can prove from here:
 
-- **Full-stack at production scale** — JS/TS, PHP, React/Node/GraphQL; web components for fun in
-  [litui](https://github.com/fjkorf/litui).
+- **Full-stack at production scale** — JS/TS, PHP, React/Node/GraphQL; a decade-plus of shipping,
+  from agency portfolios to acquisition-scale platforms ([the receipts](https://fkorf.com)).
 - **Languages for the love of it** — [FML](https://github.com/fjkorf/fmlparser), a custom markup
   language in Rust→WASM, is rendering [fkorf.com](https://fkorf.com) live right now; code merged
   into Bevy: [bevyengine/bevy#17664](https://github.com/bevyengine/bevy/pull/17664).
